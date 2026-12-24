@@ -106,6 +106,10 @@ $isValid = Luhn::isValid($fullCode);
 // $isValid = true
 ```
 
+### Error detection
+
+In an even base, every error on a single character is detected. In an odd base some are not, whatever the implementation (2 out of 6 in base 3, about 3% in base 35): prefer an even base, 36 for alphanumeric codes.
+
 ### Case insensitivity for alphanumeric bases
 
 Input is normalized to lowercase internally. Uppercase characters are accepted transparently.
